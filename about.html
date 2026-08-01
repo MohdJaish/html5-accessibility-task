@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Jaish Ahmed</title>
+  <meta name="description" content="Jaish Ahmed is a final-year Computer Science diploma student and self-taught developer, building consumer-facing products and competing in hardware design contests." />
+  <link rel="canonical" href="https://mohdjaish.github.io/about.html" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="About — Jaish Ahmed" />
+  <meta property="og:description" content="Final-year CS student, self-taught developer, solo product builder." />
+  <meta property="og:url" content="https://mohdjaish.github.io/about.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">J.</span>Ahmed</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="about-heading">
+      <div class="wrap">
+        <p class="eyebrow">About</p>
+        <h1 id="about-heading">Self-taught, project-driven, still in school.</h1>
+        <p class="lede">
+          I'm a final-year Computer Science diploma student, finishing my 12th grade in
+          parallel through an open board. Most of what I know about building software
+          I learned by shipping — reading generated code critically, tracing errors back
+          to their source, and using Git as a safety net rather than a chore.
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="story-heading">
+      <div class="wrap split">
+        <div>
+          <div class="section-heading">
+            <h2 id="story-heading">Why I build this way</h2>
+          </div>
+          <p>
+            I started using AI-assisted tools like Claude Code out of necessity, not novelty.
+            The real skill turned out to be reading the code closely enough to catch an
+            unnecessary rewrite, or fix a small error myself, instead of burning credits
+            regenerating an entire codebase. That discipline — read first, trust second —
+            shapes how I approach every project.
+          </p>
+          <p>
+            It's also why accessibility and semantic structure matter to me beyond passing
+            an audit: code that's easy to read is usually code that's easy to use.
+          </p>
+        </div>
+        <aside aria-label="Focus areas">
+          <div class="section-heading" style="margin-bottom: 1rem;">
+            <h2 style="font-size: 1.2rem;">What I focus on</h2>
+          </div>
+          <ul class="skills-list">
+            <li>Reading code closely</li>
+            <li>Stack traces</li>
+            <li>Git rollback safety</li>
+            <li>Solo product builds</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section aria-labelledby="timeline-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="timeline-heading">A rough timeline</h2>
+          <p class="eyebrow">In chronological order</p>
+        </div>
+        <ol class="timeline">
+          <li data-year="2024">
+            <h3>Magnetic Base Isolation Model</h3>
+            <p>1st place — first-year hardware competition project exploring earthquake-resistant building design.</p>
+          </li>
+          <li data-year="2025">
+            <h3>Smart Waste Segregation System</h3>
+            <p>2nd place — second-year hardware project automating waste sorting.</p>
+          </li>
+          <li data-year="2026">
+            <h3>FashionBook &amp; portfolio work</h3>
+            <p>Building a fashion social platform solo, alongside freelance resume support and a cinematic personal portfolio site.</p>
+          </li>
+          <li data-year="2026">
+            <h3>AIVOA.AI internship project</h3>
+            <p>Building an AI-powered Customer Complaint Management System with React, FastAPI, and LangGraph.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Jaish Ahmed. Built with semantic HTML5.</p>
+      <ul class="social-list" aria-label="Social links">
+        <li><a href="https://github.com/mohdjaish" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="contact.html">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

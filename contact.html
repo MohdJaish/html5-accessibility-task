@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Jaish Ahmed</title>
+  <meta name="description" content="Get in touch with Jaish Ahmed about internships, freelance work, or collaboration." />
+  <link rel="canonical" href="https://mohdjaish.github.io/contact.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Jaish Ahmed" />
+  <meta property="og:description" content="Get in touch about internships, freelance work, or collaboration." />
+  <meta property="og:url" content="https://mohdjaish.github.io/contact.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">J.</span>Ahmed</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <p class="eyebrow">Get in touch</p>
+        <h1 id="contact-heading">Let's talk about an internship, or a project.</h1>
+        <p class="lede">
+          Every field marked required is genuinely required to reply properly —
+          everything else is optional context.
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <div class="wrap split">
+        <div>
+          <h2 id="form-heading" class="visually-hidden">Contact form</h2>
+
+          <div id="form-status" role="status" aria-live="polite"></div>
+
+          <form id="contact-form" novalidate>
+            <fieldset>
+              <legend>Your details</legend>
+
+              <div class="field">
+                <label for="name">Full name <span class="required" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" aria-required="true" />
+                <p class="field-error" id="name-error" role="alert">Enter your name so I know who's writing.</p>
+              </div>
+
+              <div class="field">
+                <label for="email">Email <span class="required" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error" aria-required="true" />
+                <p class="field-hint" id="email-hint">I'll reply to this address directly.</p>
+                <p class="field-error" id="email-error" role="alert">Enter a valid email address.</p>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your message</legend>
+
+              <div class="field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" autocomplete="off" aria-describedby="subject-hint" />
+                <p class="field-hint" id="subject-hint">Optional — e.g. "Internship opening" or "Freelance project".</p>
+              </div>
+
+              <div class="field">
+                <label for="message">Message <span class="required" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+                <textarea id="message" name="message" required aria-describedby="message-error" aria-required="true"></textarea>
+                <p class="field-error" id="message-error" role="alert">Add a short message so I know how to help.</p>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+
+        <aside aria-label="Other ways to reach me">
+          <ul class="spec-meta" style="border: 1px solid var(--rule); border-radius: 3px; padding: 1rem 1.25rem;">
+            <li><span>Email</span><span>hello@mohdjaish.dev</span></li>
+            <li><span>GitHub</span><span>mohdjaish</span></li>
+            <li><span>Response time</span><span>Within 48 hours</span></li>
+            <li><span>Availability</span><span>Immediate</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Jaish Ahmed. Built with semantic HTML5.</p>
+      <ul class="social-list" aria-label="Social links">
+        <li><a href="https://github.com/mohdjaish" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="contact.html">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
