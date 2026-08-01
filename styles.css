@@ -14,6 +14,7 @@
   --rule: #d8cfbc;
   --muted: #5c5c60;
   --focus: #1d5fae;
+  --card-bg: #fffdf8;
 
   --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
   --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
@@ -21,6 +22,27 @@
 
   --measure: 68ch;
   --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  color-scheme: light;
+}
+
+/* ---- Dark theme ----
+   Every color reference in this file is a custom property, so the whole
+   palette flips here without touching component rules. Toggled by JS via
+   [data-theme="dark"] on <html>, persisted in localStorage. */
+:root[data-theme="dark"] {
+  --ink: #f3ede0;
+  --ivory: #14181b;
+  --ivory-dim: #1c2126;
+  --charcoal: #e6e1d3;
+  --brass: #d9b276;
+  --brass-deep: #e0b97e;
+  --rule: #33393e;
+  --muted: #9a968c;
+  --focus: #6fa8ff;
+  --card-bg: #1b2024;
+
+  color-scheme: dark;
 }
 
 /* ---- Reset ---- */
@@ -53,6 +75,12 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  body {
+    transition: none;
+  }
 }
 img {
   max-width: 100%;
@@ -130,6 +158,31 @@ select:focus-visible,
   color: var(--brass-deep);
 }
 
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: var(--charcoal);
+}
+.theme-toggle:hover {
+  border-color: var(--brass);
+}
+
 .nav-toggle {
   display: none;
   background: none;
@@ -184,7 +237,15 @@ select:focus-visible,
   }
 }
 
-/* ---- Layout shells ---- */
+/* ==========================================================================
+   Responsive strategy
+   Base rules below target small screens first. Typography and spacing
+   scale fluidly via clamp() so most sizes never need a breakpoint at all.
+   Structural changes (columns, nav) still use explicit breakpoints:
+   a min-width query here for a mobile-first tablet enhancement, and
+   max-width queries further down where a layout needs to collapse back
+   down for small screens (mobile nav, hero split).
+   ========================================================================== */
 main {
   display: block;
 }
@@ -192,6 +253,11 @@ main {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 var(--gutter);
+}
+@media (min-width: 900px) {
+  .wrap {
+    padding: 0 clamp(2rem, 5vw, 4rem);
+  }
 }
 
 /* ---- Hero ---- */
@@ -279,7 +345,7 @@ section:last-of-type {
 .spec-card {
   border: 1px solid var(--rule);
   border-radius: 3px;
-  background: #fffdf8;
+  background: var(--card-bg);
   padding: 1.5rem;
   position: relative;
 }
@@ -435,7 +501,7 @@ legend {
   padding: 0.7rem 0.8rem;
   border: 1px solid var(--rule);
   border-radius: 3px;
-  background: #fffdf8;
+  background: var(--card-bg);
   color: var(--charcoal);
 }
 .field textarea {
